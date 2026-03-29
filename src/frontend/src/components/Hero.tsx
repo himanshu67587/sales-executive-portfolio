@@ -1,8 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Target, TrendingUp } from "lucide-react";
 import { motion } from "motion/react";
-
-const profileImg = "/assets/generated/profile-avatar.dim_400x400.jpg";
+import profileImg from "../assets/profile-avatar.jpg";
 
 export default function Hero() {
   return (
